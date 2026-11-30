@@ -1,0 +1,8 @@
+# Versions with CPython 3.15 support
+streamlit>=1.67,<2
+pandas>=3.0.6,<4
+numpy>=2.5,<3
+scikit-learn>=1.9.1,<2
+plotly>=6.0,<7
+joblib>=1.5,<2
+pyarrow>=26,<27
